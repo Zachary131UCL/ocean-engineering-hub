@@ -1,0 +1,14 @@
+APPLICATION SUBMISSION GUIDE
+
+Please send the following for each application:
+
+1. Cover image: a 16:9 WebP, JPG or PNG image, ideally 1600 x 900 pixels and under 500 KB. Keep the main subject near the centre and avoid small text.
+2. Title: up to 50 English characters, including spaces.
+3. Introduction: up to 30 English words explaining what the application does and what visitors can explore.
+4. Author(s): the full name of each contributor, in the preferred display order. We can reuse the portrait on the group website; if unavailable or outdated, provide a suitable portrait.
+5. Category: a short research area, such as Hydrodynamics, Control or Wireless Power.
+6. Website URL: the published HTTPS address of the working application. Include the source repository URL if available.
+
+Please check that the application works without your computer or local simulation services running. Include all necessary website assets and precomputed results in the published site. Clearly state the model assumptions and supported parameter ranges within your application.
+
+The hub displays your image, title, introduction and author details in a standard card. Clicking the card opens your application in a new tab.
